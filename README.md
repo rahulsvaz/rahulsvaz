@@ -50,16 +50,6 @@ I specialize in building **high-performance Flutter apps**, modern architectures
 
 ---
 
-## 🏆 GitHub Trophies  
-![](https://github-profile-trophy.vercel.app/?username=rahulsvaz&theme=radical&no-bg=true&margin-w=8)
-
----
-
-## 📈 Top Contributions  
-![](https://github-contributor-stats.vercel.app/api?username=rahulsvaz&limit=6&theme=tokyonight&combine_all_yearly_contributions=true)
-
----
-
 ## 📱 What I Do
 - Build production-ready Flutter apps  
 - Apply BLoC + Clean Architecture  
