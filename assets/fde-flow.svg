@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Discover, Prototype, Build, Integrate, Ship, Support">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11121f"/>
+      <stop offset="100%" stop-color="#1a1b2e"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="1100" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#9ece6a"/>
+    </linearGradient>
+    <style>
+      .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      @keyframes draw { from { stroke-dashoffset: 1000 } to { stroke-dashoffset: 0 } }
+      .track { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 2.4s ease-out .2s forwards; }
+      @keyframes pop { 0% { opacity: 0; transform: scale(.6) } 70% { opacity: 1; transform: scale(1.08) } 100% { opacity: 1; transform: scale(1) } }
+      .n { opacity: 0; transform-box: fill-box; transform-origin: center; animation: pop .6s ease-out forwards; }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: translateY(0) } }
+      .l { opacity: 0; animation: fade .6s ease-out forwards; }
+      @keyframes travel { 0% { transform: translateX(0) } 100% { transform: translateX(1000px) } }
+      .dot { animation: travel 4s linear 2.6s infinite; opacity: 0; }
+      @keyframes on { to { opacity: 1 } }
+      .dotwrap { animation: on .1s linear 2.6s forwards; opacity: 0; }
+      @keyframes glow { 0%,100% { opacity: .25 } 50% { opacity: .7 } }
+      .halo { animation: glow 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="208" rx="20" fill="url(#bg)" stroke="#3b4261" stroke-opacity=".7"/>
+
+  <path class="track" d="M100 86 H1100" stroke="url(#line)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <g class="dotwrap"><circle class="dot" cx="100" cy="86" r="6" fill="#ffffff"/></g>
+
+  <g class="f" text-anchor="middle">
+    <!-- 1 -->
+    <g><circle class="halo" cx="100" cy="86" r="34" fill="#7aa2f7" opacity=".3"/>
+      <g class="n" style="animation-delay:.2s"><circle cx="100" cy="86" r="26" fill="#1f2335" stroke="#7aa2f7" stroke-width="2.5"/><text x="100" y="93" font-size="20" font-weight="800" fill="#7aa2f7">01</text></g>
+      <g class="l" style="animation-delay:.4s"><text x="100" y="146" font-size="17" font-weight="700" fill="#e0e6ff">Discover</text><text x="100" y="170" font-size="13" fill="#a9b1d6">workshops &amp; users</text></g></g>
+    <!-- 2 -->
+    <g><circle class="halo" cx="300" cy="86" r="34" fill="#7dcfff" opacity=".3" style="animation-delay:.4s"/>
+      <g class="n" style="animation-delay:.6s"><circle cx="300" cy="86" r="26" fill="#1f2335" stroke="#7dcfff" stroke-width="2.5"/><text x="300" y="93" font-size="20" font-weight="800" fill="#7dcfff">02</text></g>
+      <g class="l" style="animation-delay:.8s"><text x="300" y="146" font-size="17" font-weight="700" fill="#e0e6ff">Prototype</text><text x="300" y="170" font-size="13" fill="#a9b1d6">Figma + live demo</text></g></g>
+    <!-- 3 -->
+    <g><circle class="halo" cx="500" cy="86" r="34" fill="#bb9af7" opacity=".3" style="animation-delay:.8s"/>
+      <g class="n" style="animation-delay:1s"><circle cx="500" cy="86" r="26" fill="#1f2335" stroke="#bb9af7" stroke-width="2.5"/><text x="500" y="93" font-size="20" font-weight="800" fill="#bb9af7">03</text></g>
+      <g class="l" style="animation-delay:1.2s"><text x="500" y="146" font-size="17" font-weight="700" fill="#e0e6ff">Build</text><text x="500" y="170" font-size="13" fill="#a9b1d6">clean, tested code</text></g></g>
+    <!-- 4 -->
+    <g><circle class="halo" cx="700" cy="86" r="34" fill="#ff9e64" opacity=".3" style="animation-delay:1.2s"/>
+      <g class="n" style="animation-delay:1.4s"><circle cx="700" cy="86" r="26" fill="#1f2335" stroke="#ff9e64" stroke-width="2.5"/><text x="700" y="93" font-size="20" font-weight="800" fill="#ff9e64">04</text></g>
+      <g class="l" style="animation-delay:1.6s"><text x="700" y="146" font-size="17" font-weight="700" fill="#e0e6ff">Integrate</text><text x="700" y="170" font-size="13" fill="#a9b1d6">APIs · POS · payments</text></g></g>
+    <!-- 5 -->
+    <g><circle class="halo" cx="900" cy="86" r="34" fill="#9ece6a" opacity=".3" style="animation-delay:1.6s"/>
+      <g class="n" style="animation-delay:1.8s"><circle cx="900" cy="86" r="26" fill="#1f2335" stroke="#9ece6a" stroke-width="2.5"/><text x="900" y="93" font-size="20" font-weight="800" fill="#9ece6a">05</text></g>
+      <g class="l" style="animation-delay:2s"><text x="900" y="146" font-size="17" font-weight="700" fill="#e0e6ff">Ship</text><text x="900" y="170" font-size="13" fill="#a9b1d6">Play &amp; App Store</text></g></g>
+    <!-- 6 -->
+    <g><circle class="halo" cx="1100" cy="86" r="34" fill="#73daca" opacity=".3" style="animation-delay:2s"/>
+      <g class="n" style="animation-delay:2.2s"><circle cx="1100" cy="86" r="26" fill="#1f2335" stroke="#73daca" stroke-width="2.5"/><text x="1100" y="93" font-size="20" font-weight="800" fill="#73daca">06</text></g>
+      <g class="l" style="animation-delay:2.4s"><text x="1100" y="146" font-size="17" font-weight="700" fill="#e0e6ff">Support</text><text x="1100" y="170" font-size="13" fill="#a9b1d6">monitor &amp; iterate</text></g></g>
+  </g>
+</svg>

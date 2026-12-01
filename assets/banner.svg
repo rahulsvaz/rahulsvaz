@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Rahul P — Forward Deployed Engineer and Mobile App Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1020"/>
+      <stop offset="55%" stop-color="#1a1b2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop class="s1" offset="0%" stop-color="#7aa2f7"/>
+      <stop class="s2" offset="50%" stop-color="#bb9af7"/>
+      <stop class="s3" offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24283b"/>
+      <stop offset="100%" stop-color="#1a1b26"/>
+    </linearGradient>
+    <radialGradient id="glowA"><stop offset="0%" stop-color="#7f52ff" stop-opacity=".55"/><stop offset="100%" stop-color="#7f52ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0%" stop-color="#02569b" stop-opacity=".6"/><stop offset="100%" stop-color="#02569b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowC"><stop offset="0%" stop-color="#7dcfff" stop-opacity=".35"/><stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
+    <clipPath id="phoneClip"><rect x="0" y="0" width="150" height="270" rx="20"/></clipPath>
+    <style>
+      .font { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+      @keyframes driftA { 0%,100% { transform: translate(0,0) } 50% { transform: translate(60px,30px) } }
+      @keyframes driftB { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-70px,-20px) } }
+      @keyframes driftC { 0%,100% { transform: translate(0,0) } 50% { transform: translate(40px,-35px) } }
+      .gA { animation: driftA 12s ease-in-out infinite; }
+      .gB { animation: driftB 14s ease-in-out infinite; }
+      .gC { animation: driftC 10s ease-in-out infinite; }
+
+      @keyframes rise { from { opacity: 0; transform: translateY(18px) } to { opacity: 1; transform: translateY(0) } }
+      .r1 { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) .15s forwards; }
+      .r2 { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) .45s forwards; }
+      .r3 { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) .75s forwards; }
+      .r4 { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) 1.05s forwards; }
+
+      @keyframes shimmer { 0% { stop-color: #7aa2f7 } 33% { stop-color: #bb9af7 } 66% { stop-color: #7dcfff } 100% { stop-color: #7aa2f7 } }
+      .s1 { animation: shimmer 6s linear infinite; }
+      .s2 { animation: shimmer 6s linear -2s infinite; }
+      .s3 { animation: shimmer 6s linear -4s infinite; }
+
+      @keyframes float { 0%,100% { transform: translateY(0) rotate(-6deg) } 50% { transform: translateY(-12px) rotate(-4deg) } }
+      .phone { transform-box: fill-box; transform-origin: center; animation: float 5s ease-in-out infinite; }
+      @keyframes float2 { 0%,100% { transform: translateY(0) rotate(7deg) } 50% { transform: translateY(10px) rotate(5deg) } }
+      .phone2 { transform-box: fill-box; transform-origin: center; animation: float2 6s ease-in-out infinite; }
+
+      @keyframes scroll { 0% { transform: translateY(0) } 100% { transform: translateY(-120px) } }
+      .feed { animation: scroll 6s linear infinite; }
+
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9 } 50% { transform: scale(1.18); opacity: .4 } }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-in-out infinite; }
+
+      @keyframes ring { 0% { r: 14; opacity: .8 } 100% { r: 40; opacity: 0 } }
+      .ring { animation: ring 2s ease-out infinite; }
+      .ring2 { animation: ring 2s ease-out 1s infinite; }
+
+      @keyframes twinkle { 0%,100% { opacity: .15 } 50% { opacity: .9 } }
+      .t { animation: twinkle 3s ease-in-out infinite; }
+
+      @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+      .caret { animation: blink 1s step-end infinite; }
+
+      @keyframes dash { to { stroke-dashoffset: -40 } }
+      .link { stroke-dasharray: 6 8; animation: dash 1.4s linear infinite; }
+
+      @keyframes bar { 0%,100% { transform: scaleY(.35) } 50% { transform: scaleY(1) } }
+      .bar { transform-box: fill-box; transform-origin: bottom; animation: bar 1.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+
+    <!-- moving glows -->
+    <circle class="gA" cx="180" cy="60" r="220" fill="url(#glowA)"/>
+    <circle class="gB" cx="980" cy="300" r="260" fill="url(#glowB)"/>
+    <circle class="gC" cx="760" cy="40" r="160" fill="url(#glowC)"/>
+
+    <!-- grid -->
+    <g stroke="#ffffff" stroke-opacity=".035">
+      <path d="M0 68H1200M0 136H1200M0 204H1200M0 272H1200"/>
+      <path d="M100 0V340M200 0V340M300 0V340M400 0V340M500 0V340M600 0V340M700 0V340M800 0V340M900 0V340M1000 0V340M1100 0V340"/>
+    </g>
+
+    <!-- stars -->
+    <g fill="#c0caf5">
+      <circle class="t" cx="560" cy="40" r="1.6"/>
+      <circle class="t" cx="640" cy="300" r="1.4" style="animation-delay:.6s"/>
+      <circle class="t" cx="90" cy="290" r="1.8" style="animation-delay:1.2s"/>
+      <circle class="t" cx="720" cy="190" r="1.2" style="animation-delay:1.8s"/>
+      <circle class="t" cx="1150" cy="50" r="1.6" style="animation-delay:.9s"/>
+      <circle class="t" cx="440" cy="310" r="1.3" style="animation-delay:2.2s"/>
+      <circle class="t" cx="40" cy="40" r="1.4" style="animation-delay:1.5s"/>
+    </g>
+
+    <!-- LEFT: text block -->
+    <g class="font">
+      <g class="r1">
+        <rect x="64" y="58" width="252" height="30" rx="15" fill="#7aa2f7" fill-opacity=".12" stroke="#7aa2f7" stroke-opacity=".45"/>
+        <circle class="pulse" cx="84" cy="73" r="5" fill="#9ece6a"/>
+        <text x="98" y="78" font-size="14" font-weight="600" fill="#c0caf5" letter-spacing=".5">Open to work · Mysuru, India</text>
+      </g>
+
+      <text class="r2" x="62" y="152" font-size="66" font-weight="800" fill="url(#name)" letter-spacing="-1">Rahul P</text>
+
+      <g class="r3">
+        <text x="64" y="194" font-size="23" font-weight="600" fill="#e0e6ff">Forward Deployed Engineer</text>
+        <text x="64" y="224" font-size="23" font-weight="600" fill="#e0e6ff">Full-Stack Mobile Developer</text>
+      </g>
+
+      <g class="r4">
+        <text class="mono" x="64" y="270" font-size="15" fill="#7dcfff">&gt; flutter · kotlin · swift · node · agora · payments<tspan class="caret" fill="#bb9af7">▍</tspan></text>
+        <text x="64" y="302" font-size="14" fill="#a9b1d6">From the first customer call to the Play Store &amp; App Store release.</text>
+      </g>
+    </g>
+
+    <!-- RIGHT: connection lines between devices -->
+    <g fill="none" stroke="#7aa2f7" stroke-width="2" stroke-opacity=".6">
+      <path class="link" d="M842 170 C 900 120, 960 120, 1010 150"/>
+      <path class="link" d="M842 210 C 900 260, 960 260, 1010 220" style="animation-delay:.7s"/>
+    </g>
+
+    <!-- Phone 1 (app feed) -->
+    <g transform="translate(700 40)">
+      <g class="phone">
+        <rect x="-6" y="-6" width="162" height="282" rx="26" fill="#0b0c16" stroke="#3b4261" stroke-width="2"/>
+        <g clip-path="url(#phoneClip)">
+          <rect width="150" height="270" fill="url(#screen)"/>
+          <g class="feed">
+            <g fill="#3b4261">
+              <rect x="14" y="40" width="122" height="54" rx="10" fill="#7f52ff" fill-opacity=".55"/>
+              <rect x="22" y="52" width="60" height="8" rx="4" fill="#ffffff" fill-opacity=".85"/>
+              <rect x="22" y="68" width="90" height="6" rx="3" fill="#ffffff" fill-opacity=".5"/>
+              <rect x="14" y="104" width="58" height="58" rx="10" fill="#02569b"/>
+              <rect x="78" y="104" width="58" height="58" rx="10" fill="#0175c2" fill-opacity=".7"/>
+              <rect x="14" y="172" width="122" height="10" rx="5"/>
+              <rect x="14" y="190" width="90" height="10" rx="5"/>
+              <rect x="14" y="214" width="122" height="54" rx="10" fill="#9ece6a" fill-opacity=".45"/>
+              <rect x="14" y="278" width="58" height="58" rx="10" fill="#bb9af7" fill-opacity=".6"/>
+              <rect x="78" y="278" width="58" height="58" rx="10" fill="#7dcfff" fill-opacity=".45"/>
+              <rect x="14" y="346" width="122" height="10" rx="5"/>
+              <rect x="14" y="364" width="90" height="10" rx="5"/>
+            </g>
+          </g>
+          <rect width="150" height="30" fill="#1a1b26"/>
+          <rect x="55" y="9" width="40" height="10" rx="5" fill="#0b0c16"/>
+          <rect y="236" width="150" height="34" fill="#1a1b26"/>
+          <g fill="#565f89">
+            <circle cx="30" cy="253" r="5" fill="#7aa2f7"/><circle cx="62" cy="253" r="5"/><circle cx="94" cy="253" r="5"/><circle cx="124" cy="253" r="5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Phone 2 (video call) -->
+    <g transform="translate(1000 70)">
+      <g class="phone2">
+        <rect x="-5" y="-5" width="140" height="230" rx="22" fill="#0b0c16" stroke="#3b4261" stroke-width="2"/>
+        <rect width="130" height="220" rx="18" fill="#1f2335"/>
+        <circle class="ring" cx="65" cy="88" r="14" fill="none" stroke="#9ece6a" stroke-width="2"/>
+        <circle class="ring2" cx="65" cy="88" r="14" fill="none" stroke="#9ece6a" stroke-width="2"/>
+        <circle cx="65" cy="88" r="26" fill="#3b4261"/>
+        <circle cx="65" cy="80" r="9" fill="#a9b1d6"/>
+        <path d="M48 104 Q65 88 82 104" fill="#a9b1d6"/>
+        <text class="font" x="65" y="140" font-size="11" font-weight="600" fill="#c0caf5" text-anchor="middle">Agora video call</text>
+        <g transform="translate(40 150)">
+          <rect class="bar" x="0" y="0" width="5" height="18" rx="2" fill="#7dcfff"/>
+          <rect class="bar" x="10" y="0" width="5" height="18" rx="2" fill="#7dcfff" style="animation-delay:.2s"/>
+          <rect class="bar" x="20" y="0" width="5" height="18" rx="2" fill="#7dcfff" style="animation-delay:.4s"/>
+          <rect class="bar" x="30" y="0" width="5" height="18" rx="2" fill="#7dcfff" style="animation-delay:.6s"/>
+          <rect class="bar" x="40" y="0" width="5" height="18" rx="2" fill="#7dcfff" style="animation-delay:.8s"/>
+        </g>
+        <circle cx="40" cy="194" r="12" fill="#f7768e"/>
+        <rect x="35" y="192" width="10" height="4" rx="2" fill="#fff"/>
+        <circle cx="90" cy="194" r="12" fill="#9ece6a"/>
+        <circle cx="90" cy="194" r="4" fill="#fff"/>
+      </g>
+    </g>
+
+    <!-- border -->
+    <rect x="1" y="1" width="1198" height="338" rx="21" fill="none" stroke="url(#name)" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+</svg>
