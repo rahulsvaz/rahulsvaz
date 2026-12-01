@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/mrsvaz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://instagram.com/svaz._"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30" alt="Instagram"/></a>&nbsp;
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email"/></a>&nbsp;
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" height="30" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/rahul2200"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:rahulcodes46@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email"/></a>&nbsp;
+  <a href="tel:+918880772200"><img src="https://img.shields.io/badge/Phone-%2B91%2088807%2072200-25D366?style=for-the-badge&logo=phone&logoColor=white" height="30" alt="Phone"/></a>&nbsp;
+  <a href="https://instagram.com/svaz._"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30" alt="Instagram"/></a>
 </p>
 
 <p align="center">
@@ -191,10 +191,6 @@ Billing, receipt printing &amp; payment gateway integration<br/><br/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulsvaz&theme=tokyo-night&hide_border=true&radius=14&area=true" width="100%" alt="Contribution graph"/>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulsvaz/rahulsvaz/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulsvaz/rahulsvaz/output/github-snake.svg"/>
@@ -227,6 +223,11 @@ Billing, receipt printing &amp; payment gateway integration<br/><br/>
 - 📱 Freelance &amp; contract mobile app projects
 - 🌱 Open-source Flutter &amp; Kotlin collaboration
 - 🎤 Talking about mobile architecture and shipping fast
+
+<p align="center">
+📧 <a href="mailto:rahulcodes46@gmail.com">rahulcodes46@gmail.com</a><br/>
+📞 <a href="tel:+918880772200">+91 88807 72200</a>
+</p>
 
 </td>
 </tr>
