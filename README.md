@@ -181,10 +181,7 @@ Billing, receipt printing &amp; payment gateway integration<br/><br/>
 <!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
 <h2 align="center">📊 GitHub Analytics</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rahulsvaz&theme=tokyonight&hide_border=true&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&border_radius=14" height="170" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulsvaz&theme=tokyonight&layout=compact&hide_border=true&border_radius=14&langs_count=8" height="170" alt="Top languages"/>
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rahulsvaz&theme=tokyonight&hide_border=true&border_radius=14" width="100%" alt="GitHub streak"/>
