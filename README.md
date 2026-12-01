@@ -19,7 +19,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rahulsvaz&label=Profile%20views&color=7f52ff&style=flat-square" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/rahulsvaz?label=Followers&style=flat-square&color=7aa2f7&labelColor=1a1b27" alt="Followers"/>
-  <img src="https://img.shields.io/badge/Based%20in-Mysuru%2C%20India-9ece6a?style=flat-square&labelColor=1a1b27" alt="Location"/>
+  <img src="https://img.shields.io/badge/Based%20in-Kannur%2C%20India-9ece6a?style=flat-square&labelColor=1a1b27" alt="Location"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
